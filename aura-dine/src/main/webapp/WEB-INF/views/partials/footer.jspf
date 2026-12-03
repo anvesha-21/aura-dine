@@ -1,0 +1,10 @@
+<footer class="aura-footer py-4 text-center">
+    <div class="container">
+        <p class="mb-1 brand-gold">AURA DINE · PURE VEGETARIAN FINE DINING</p>
+        <small>&copy; <%= java.time.Year.now() %> Aura Dine</small>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="<%= ctx %>/js/app.js"></script>
+</body>
+</html>
